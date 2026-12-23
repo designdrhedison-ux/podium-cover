@@ -1,0 +1,11 @@
+[
+  {
+    "products": ["bottle.png", "jar.png", "tube.png"],
+    "title": "SPRING COLLECTION",
+    "subtitle": "Three new products for your routine",
+    "light": "#e8f7e8",
+    "deep": "#9ccca6",
+    "ink": "#1c5c38",
+    "out": "output/sample.jpg"
+  }
+]
